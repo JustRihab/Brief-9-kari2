@@ -1,4 +1,5 @@
 -- 1. Clients (10 lignes)
+
 INSERT INTO clients (telephone, ref_carnet, nom, prenom, email, ville, date_permis, source, remarque) VALUES
 ('0601234510', 'C10', 'Bouzid', 'Anas', 'anas.bouzid@exemple.ma', 'Nador', '2022-12-01', 'Facebook', 'jamais loue'),
 ('0612345601', 'C01', 'El Amrani', 'Karim', 'karim.elamrani@exemple.ma', 'Nador', '2015-06-12', 'Facebook', NULL),
@@ -12,6 +13,7 @@ INSERT INTO clients (telephone, ref_carnet, nom, prenom, email, ville, date_perm
 ('0690123409', 'C09', 'Garcia', 'Lucia', 'lucia.garcia@exemple.es', 'Malaga', '2014-10-03', 'Booking', 'visiteuse MRE amie');
 
 -- 2. Vehicules (6 lignes)
+
 INSERT INTO vehicules (immatriculation, marque, modele, annee, carburant, couleur, prix_jour_centimes, kilometrage) VALUES
 ('48213-A-6', 'Dacia', 'Logan', '2021', 'diesel', 'blanc', 25000, 45200),
 ('51877-B-6', 'Renault', 'Clio 5', '2022', 'essence', 'gris', 30000, 31800),
@@ -20,7 +22,8 @@ INSERT INTO vehicules (immatriculation, marque, modele, annee, carburant, couleu
 ('55901-B-6', 'Dacia', 'Duster', '2022', 'diesel', 'bleu', 45000, 40150),
 ('62458-A-6', 'Toyota', 'Corolla Hybride', '2024', 'hybride', 'blanc', 60000, 9600);
 
---3. Reservations (22 lignes)
+-- 3. Reservations (22 lignes)
+
 INSERT INTO reservations (ref, telephone_client, immatriculation, date_debut, date_fin, prix_jour_centimes, caution_centimes, statut, note) VALUES
 ('R001','0612345601','48213-A-6','2026-09-05','2026-09-08',25000,200000,'terminee',NULL),
 ('R002','0656789005','62458-A-6','2026-09-10','2026-09-20',60000,500000,'terminee','vacances'),
@@ -45,7 +48,8 @@ INSERT INTO reservations (ref, telephone_client, immatriculation, date_debut, da
 ('R021','0678901207','55901-B-6','2027-01-05','2027-01-09',45000,300000,'en_attente',NULL),
 ('R022','0623456702','48213-A-6','2027-01-15','2027-01-17',25000,200000,'confirmee',NULL);
 
---4. Paiements (18 lignes)
+-- 4. Paiements (18 lignes)
+
 INSERT INTO paiements (ref, ref_reservation, date_paiement, montant_centimes, mode_paiement) VALUES
 ('P001', 'R001', '2026-09-08', 75000, 'especes'),
 ('P002', 'R002', '2026-09-10', 300000, 'carte'),
@@ -67,6 +71,7 @@ INSERT INTO paiements (ref, ref_reservation, date_paiement, montant_centimes, mo
 ('P018', 'R012', '2026-11-30', 40000, 'especes');
 
 -- 5. Entretiens (9 lignes)
+
 INSERT INTO entretiens (ref, immatriculation, type, date_prevue, date_realisee, cout_centimes, detail) VALUES
 ('E01', '48213-A-6', 'vidange', '2026-09-20', '2026-09-20', 45000, '46000 km'),
 ('E02', '37129-D-6', 'pneus', '2026-10-05', '2026-10-06', 180000, 'Michelin x4'),
